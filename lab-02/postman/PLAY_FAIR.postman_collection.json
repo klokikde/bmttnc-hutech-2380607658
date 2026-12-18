@@ -1,0 +1,108 @@
+{
+  "info": {
+    "name": "PLAY FAIR",
+    "_postman_id": "40fc97d9-928b-42f0-89a7-c8f6f2d3e445",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "creatematrix",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"key\": \"MONARCHY\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/playfair/creatematrix",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "playfair",
+            "creatematrix"
+          ]
+        }
+      }
+    },
+    {
+      "name": "encrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"plain_text\": \"HOMNAYHANHDONG\",\n    \"key\": \"MONARCHY\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/playfair/encrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "playfair",
+            "encrypt"
+          ]
+        }
+      }
+    },
+    {
+      "name": "decrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"cipher_text\": \"FHOANBBOOYHRYQ\",\n    \"key\": \"MONARCHY\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/playfair/decrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "playfair",
+            "decrypt"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000/api"
+    }
+  ]
+}

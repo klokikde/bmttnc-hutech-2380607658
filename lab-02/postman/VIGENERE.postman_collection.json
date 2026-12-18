@@ -1,0 +1,77 @@
+{
+  "info": {
+    "name": "VIGENERE",
+    "_postman_id": "4dd3126e-e1bc-4e00-998d-0806e4da29b2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "encrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"plain_text\": \"HUTECH\",\n    \"key\": \"ABC\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/vigenere/encrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "vigenere",
+            "encrypt"
+          ]
+        }
+      }
+    },
+    {
+      "name": "decrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"cipher_text\": \"HVVEDJ\",\n    \"key\": \"ABC\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/vigenere/decrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "vigenere",
+            "decrypt"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000/api"
+    }
+  ]
+}

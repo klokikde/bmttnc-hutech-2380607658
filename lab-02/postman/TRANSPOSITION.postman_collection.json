@@ -1,0 +1,77 @@
+{
+  "info": {
+    "name": "TRANSPOSITION",
+    "_postman_id": "0e589b38-6fcc-4caf-94b7-aa181a3b08f6",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "encrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"plain_text\": \"HUTECH\",\n    \"key\": \"3\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/transposition/encrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "transposition",
+            "encrypt"
+          ]
+        }
+      }
+    },
+    {
+      "name": "decrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"cipher_text\": \"HEUCTH\",\n    \"key\": \"3\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/transposition/decrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "transposition",
+            "decrypt"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000/api"
+    }
+  ]
+}

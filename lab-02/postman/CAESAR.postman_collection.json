@@ -1,0 +1,77 @@
+{
+  "info": {
+    "name": "CAESAR",
+    "_postman_id": "9ff40d88-30f2-40c2-a8a2-37567687e738",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "encrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"plain_text\": \"HUTECH\",\n    \"key\": \"3\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/caesar/encrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "caesar",
+            "encrypt"
+          ]
+        }
+      }
+    },
+    {
+      "name": "decrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"cipher_text\": \"KXWHFK\",\n    \"key\": \"3\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/caesar/decrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "caesar",
+            "decrypt"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000/api"
+    }
+  ]
+}

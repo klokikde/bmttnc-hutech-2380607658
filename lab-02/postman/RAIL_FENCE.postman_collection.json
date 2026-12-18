@@ -1,0 +1,77 @@
+{
+  "info": {
+    "name": "RAIL FENCE",
+    "_postman_id": "b89cfe28-66cc-425c-962f-3f3fae376ac2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "encrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"plain_text\": \"HUTECHUNIVERSITY\",\n    \"key\": \"3\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/railfence/encrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "railfence",
+            "encrypt"
+          ]
+        }
+      }
+    },
+    {
+      "name": "decrypt",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"cipher_text\": \"HCISUEHNVRIYTUET\",\n    \"key\": \"3\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/railfence/decrypt",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "railfence",
+            "decrypt"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000/api"
+    }
+  ]
+}
