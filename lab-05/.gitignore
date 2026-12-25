@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# Khóa riêng của SSL không được đưa lên GitHub
+*.key
